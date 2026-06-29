@@ -1,0 +1,6 @@
+name, age, experience, is_employed, gender, place
+Nasser, 25, 2, True, male, Amman Jordan
+Brandon, 28, 5, True, male, Texas US
+Ahmed, 18, 0, False, male, Sydney Australia
+Maria, 31, 7, False, female, London UK
+Aya, 27, 3, True, female, Amman Jordan

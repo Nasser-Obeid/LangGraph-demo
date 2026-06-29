@@ -1,0 +1,5 @@
+langgraph==1.2.6
+pydantic==2.13.4
+pandas==3.0.3
+requests==2.34.2
+jupyter
